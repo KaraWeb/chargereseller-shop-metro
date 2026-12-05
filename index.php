@@ -41,48 +41,14 @@
 						<div class="operator Rightel" data-type="RTL" data-name="رایتل"></div>
 					</div>
 					<div class="charge-type-container">
-						<section>
-							<label class="charge-type" data-price="1000">
-								<input type="radio" name="radio-topup" class="charge-button" checked="checked" value="1000"></input>
-								<p>1000 تومانی</p>
-							</label>
-						</section>
-						<section>
-							<label class="charge-type" data-price="2000">
-								<input type="radio" name="radio-topup" class="charge-button"  value="2000"></input>
-								<p>2000 تومانی</p>
-							</label>
-						</section>
-						<section>
-							<label class="charge-type" data-price="5000">
-								<input type="radio" name="radio-topup" class="charge-button"  value="5000"></input>
-								<p>5000 تومانی</p>
-							</label>
-						</section>
-						<section>
-							<label class="charge-type" data-price="10000">
-								<input type="radio" name="radio-topup" class="charge-button"  value="10000"></input>
-								<p>10000 تومانی</p>
-							</label>
-						</section>
-						<section>
-							<label class="charge-type" data-price="20000">
-								<input type="radio" name="radio-topup" class="charge-button" value="20000"></input>
-								<p>20000 تومانی</p>
-							</label>
-						</section>
 					</div>
 					<div class="magiccharge">
 						<input value="1" id="magiccharge" name="data[Magic]" type="checkbox" class="checkbox">
-						<label for="magiccharge">شارژ شگفت انگیز</label> 
+						<label for="magiccharge">شارژ شورانگیز</label> 
 					</div>
 					<div class="nonecredit-mtn">
 						<input value="1" id="nonecredit-mtn" name="data[NonCreditMTN]" type="checkbox" class="checkbox">
 						<label for="nonecredit-mtn">قبض (شارژ) دائمی ایرانسل</label>
-					</div>
-					<div class="wimax">
-						<input value="wimax" id="wimax" name="data[wimax]" type="checkbox" class="checkbox">
-						<label for="wimax">شارژ وایمکس</label>
 					</div>
 				</section>
 				<section class="pin">
@@ -92,36 +58,6 @@
 						<div class="operator Rightel" data-type="RTL" data-name="رایتل"></div>
 					</div>
 					<div class="charge-type-container">
-						<section>
-							<label class="charge-type" data-price="1000">
-								<input type="radio" name="radio-topup" class="charge-button" data-price="1000"></input>
-								<p>1000 تومانی</p>
-							</label>
-						</section>
-						<section>
-							<label class="charge-type" data-price="2000">
-								<input type="radio" name="radio-topup" class="charge-button"  data-price="2000"></input>
-								<p>2000 تومانی</p>
-							</label>
-						</section>
-						<section>
-							<label class="charge-type" data-price="5000">
-								<input type="radio" name="radio-topup" class="charge-button"  data-price="5000"></input>
-								<p>5000 تومانی</p>
-							</label>
-						</section>
-						<section>
-							<label class="charge-type" data-price="10000">
-								<input type="radio" name="radio-topup" class="charge-button"  data-price="10000"></input>
-								<p>10000 تومانی</p>
-							</label>
-						</section>
-						<section>
-							<label class="charge-type" data-price="20000">
-								<input type="radio" name="radio-topup" class="charge-button" data-price="20000"></input>
-								<p>20000 تومانی</p>
-							</label>
-						</section>
 					</div>
 					<div class="pin-counter">
 						<div class="increase"></div>
@@ -313,7 +249,7 @@
 		<script src="js/jquery.cookie.min.js"></script>
 		<script type='text/javascript' src='js/jquery.qtip.min.js'></script>
 		<script type='text/javascript' src='js/sweetalert2.js'></script>
-		<script src="js/script.min.js?v=1.2"></script>
+		<script src="js/script.min.js?v=1.3"></script>
 		<script type="text/javascript" src="https://cdn.zarinpal.com/zarinak/v1/checkout.js"></script>
 	</div>
 	<div class="load">
